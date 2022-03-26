@@ -1,2 +1,2 @@
-- _Home
-- [_Contributing](https://github.com/matinnuhamunada/27255_week_11/wiki/_Contributing)
+- [[Home]]
+  - [[_Contributing]]
